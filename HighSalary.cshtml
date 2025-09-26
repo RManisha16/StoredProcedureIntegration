@@ -1,0 +1,23 @@
+﻿@model List<Employee>
+
+<h2>Employees with Salary > 50000</h2>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Salary</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var emp in Model)
+        {
+            <tr>
+                <td>@emp.Id</td>
+                <td>@emp.eName</td>
+                <td>@emp.Salary</td>
+            </tr>
+        }
+    </tbody>
+</table>
